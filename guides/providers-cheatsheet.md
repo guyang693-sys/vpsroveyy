@@ -18,6 +18,8 @@
 - **BandwagonHost（搬瓦工）**：DC6/DC9 CN2 GIA-E 与限量版传家宝经常秒无，建议开启补货提醒 → [搬瓦工实时库存](https://vps.roveyy.com/provider/bandwagonhost)
 - **DMIT**：美西 LAX Pro（CN2 GIA）、Eyeball（9929+CMIN2）及香港 Tier1/Pro，稳定性公认一线 → [DMIT 实时库存](https://vps.roveyy.com/provider/dmit)
 - **ZgoVPS**：美西 / 日本 / 德国 9929 与 CMIN2 系列性价比高，经常有促销 → [ZgoVPS 实时库存](https://vps.roveyy.com/provider/zgovps)
+- **VMISS**：提供日本 / 香港 / 美西 CN2 GIA、IIJ、9929 等多条亚太与美西优化路线 → [VMISS 实时库存](https://vps.roveyy.com/provider/vmiss)
+- **YUNYOO**：日本 / 香港等高性价比轻量款，入门月价常在 `$2~$5` 区间 → [YUNYOO 实时库存](https://vps.roveyy.com/provider/yunyoo)
 - **V.PS**：全球多机房（香港/日本/美西/欧洲），线路选择丰富 → [V.PS 实时库存](https://vps.roveyy.com/provider/vps_hosting)
 - **VMRack / GoMami / PanStar / 春风云**：专注亚太与美西优化路线的小众高性价比选择 → [主站按线路筛选](https://vps.roveyy.com)
 

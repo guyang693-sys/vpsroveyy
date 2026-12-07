@@ -1,13 +1,15 @@
 # 海外高性价比 VPS 选机与回国优化线路指南（2026）
 
-一份面向中国大陆网络环境的海外 VPS 选机速查手册：帮你 3 分钟搞懂 **CN2 GIA / AS9929 / CMIN2 / AS4837** 的区别，附 **17 家热门商家实时库存雷达、最新优惠码与开源测速脚本清单**。
+一份面向中国大陆网络环境的海外 VPS 选机速查手册：帮你 3 分钟搞懂 **CN2 GIA / AS9929 / CMIN2 / AS4837** 的区别，附 **19 家热门商家实时库存雷达、最新优惠码与开源测速/RSS 补货推送脚本**。
 
-> 🔔 **实时库存与秒级补货工具**  
-> - **在线雷达看板**：[https://vps.roveyy.com](https://vps.roveyy.com)（实时监控 17 家商家近千款套餐，支持按地区 / 线路 / 预算筛选与对比）  
+> 🔔 **实时库存、专题指南与秒级补货工具**  
+> - **在线雷达看板**：[https://vps.roveyy.com](https://vps.roveyy.com)（实时监控 19 家商家上千款套餐，支持按地区 / 线路 / 预算筛选、折算月价与横向对比）  
+> - **热门单商家补货专题**：[DMIT（大妈）补货监控与抢购指南](./guides/dmit-restock-guide.md) · [搬瓦工限量版补货监控指南](./guides/bandwagonhost-restock-guide.md)  
 > - **Telegram 性价比补货频道**：[@vps_leida](https://t.me/vps_leida)（仅播报月付 `$30` 以内高性价比补货，防刷屏）  
 > - **Telegram 自定义私信提醒 Bot**：[@vps_roveyy_bot](https://t.me/vps_roveyy_bot)（按商家 / 线路 / 预算订阅，有货一对一私信）  
-> - **RSS 补货订阅源**：[`https://vps.roveyy.com/rss.xml`](https://vps.roveyy.com/rss.xml)  
-> - **IP 纯净度快速检测**：[`https://vps.roveyy.com/#/ip`](https://vps.roveyy.com/#/ip)
+> - **RSS 补货订阅源**：[`https://vps.roveyy.com/rss.xml`](https://vps.roveyy.com/rss.xml)（配合本仓库 [`scripts/rss_restock_notifier.py`](./scripts/rss_restock_notifier.py) 可自建定向提醒）  
+> - **IP 纯净度快速检测**：[`https://vps.roveyy.com/#/ip`](https://vps.roveyy.com/#/ip)  
+> - **AI / 大模型站点摘要**：[`https://vps.roveyy.com/llms.txt`](https://vps.roveyy.com/llms.txt)
 
 ---
 
@@ -56,10 +58,43 @@
 | **HHOST** | 香港/日本等亚太线路节点 | [查看实时库存](https://vps.roveyy.com/provider/hhost) |
 | **PanStar** | 美西/香港等高性价比多线路套餐 | [查看实时库存](https://vps.roveyy.com/provider/panstar) |
 | **闪盾（shandun）** | 多机房优化与高防产品 | [查看实时库存](https://vps.roveyy.com/provider/shandun) |
+| **VMISS** | 日本 / 香港 / 美西 CN2 GIA、IIJ 与 9929/CMIN2 | [查看实时库存](https://vps.roveyy.com/provider/vmiss) |
+| **YUNYOO** | 日本 / 香港等高性价比轻量云服务器 | [查看实时库存](https://vps.roveyy.com/provider/yunyoo) |
 
 ---
 
-## 四、买完 VPS 怎么验货？（常用开源检测命令）
+## 四、常见 VPS 实时库存监控工具横向对比
+
+如果你主要想蹲 **DMIT、搬瓦工、RackNerd** 等热门商家的静默补货，社区常见免费工具对比如下：
+
+| 监控工具 / 站名 | 核心监控定位 | 推送与订阅特点 | 适用人群 |
+| :--- | :--- | :--- | :--- |
+| **[VPS 雷达 (vps.roveyy.com)](https://vps.roveyy.com)** | 覆盖 19 家热门 VPS 商家，含优惠码与近 30 天补货记录 | 年/季付统一**折算月价与人民币参考价**；`@vps_leida` 仅推 `$30` 内性价比款防刷屏；`@vps_roveyy_bot` 支持一对一按商家/线路/预算私信；提供标准 `/rss.xml` 与免费 IP 检测 | 不想被高价冷门款刷屏、需要多商家比价与精确条件通知的用户 |
+| **HostMonit (`stock.hostmonit.com`)** | 老牌全球 VPS 库存监控站 | 覆盖商家数量多，`@hostmonit` 频道历史久、动态全 | 习惯在全量频道里自己盯特定关键词的老玩家 |
+| **VPS 丁 (`vpsding.com`)** | 常见中文 VPS 库存聚合页面 | 提供商家独立汇总页与实时在售列表 | 快速翻看各商家当前库存状态 |
+| **Qixi (`stock.qixi.me`)** | 轻量库存状态查询看板 | 页面简洁，方便直接核对单个热门商家余量 | 临时打开网页人工复查有货情况 |
+
+👉 针对热门商家的专项攻略：
+- [DMIT（大妈）补货监控与选机抢购指南](./guides/dmit-restock-guide.md)
+- [搬瓦工（BandwagonHost）限量版补货监控与抢购指南](./guides/bandwagonhost-restock-guide.md)
+
+---
+
+## 五、自建定向补货提醒：零依赖 Python RSS 推送脚本
+
+不想加太多大频道？本仓库内置了零第三方依赖的 [`scripts/rss_restock_notifier.py`](./scripts/rss_restock_notifier.py)（仅用 Python 标准库），3 行命令即可定时抓取 [`https://vps.roveyy.com/rss.xml`](https://vps.roveyy.com/rss.xml) 并按商家、关键词和月价过滤推送：
+
+```bash
+git clone https://github.com/guyang693-sys/vpsroveyy.git && cd vpsroveyy
+# 干跑测试：只筛选 DMIT 或搬瓦工且月价 <= $30 的最新补货
+python scripts/rss_restock_notifier.py --providers DMIT,BANDWAGONHOST --max-price 30 --once --dry-run
+```
+
+支持通过环境变量 `TG_BOT_TOKEN` / `TG_CHAT_ID` 推到你自己的 Telegram，或通过 `NOTIFY_WEBHOOK_URL` 推送到任意 Webhook。
+
+---
+
+## 六、买完 VPS 怎么验货？（常用开源检测命令）
 
 拿到新机器后，建议跑下面几个社区常用的开源检测脚本验证 CPU、磁盘 I/O、流媒体解锁与真实回程路由（切勿使用来路不明的闭源脚本）：
 
@@ -76,7 +111,7 @@
 
 ---
 
-## 五、免责声明与贡献
+## 七、免责声明与贡献
 
 - 本仓库整理的网络线路知识、开源测试命令及商家页面索引仅供学习与技术选型参考，购买前请以各商家官网实时条款与价格为准。
 - 欢迎提 Issue 补充你常蹲的冷门性价比商家或线路勘误，我们会同步评估收录进 [VPS 雷达](https://vps.roveyy.com)。
