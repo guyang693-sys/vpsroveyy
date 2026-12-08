@@ -1,6 +1,11 @@
 # VPS Radar: Live Cloud & Budget KVM VPS Stock Tracker, CN-Route Guide & Restock Alerts (2026)
 
-[简体中文](./README.md) | **English** | [Live Stock Leaderboard (`LIVE-STOCK.md`)](./LIVE-STOCK.md)
+[简体中文](./README.md) | **English** | [Live Stock Leaderboard (`LIVE-STOCK.md`)](./LIVE-STOCK.md) | [3-Min Embed, Webhook & Badges Guide](./guides/embed-and-webhook-guide.md#english-integration-guide)
+
+[![VPS Radar Providers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fvps.roveyy.com%2Fapi%2Fproviders&query=%24.total&label=VPS%20Providers&suffix=%20monitored&color=10b981)](https://vps.roveyy.com)
+[![VPS Radar In-Stock Plans](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fvps.roveyy.com%2Fapi%2Fplans%3Fin_stock%3Dtrue%26limit%3D1&query=%24.total&label=In-Stock%20VPS&suffix=%20available&color=22c55e)](https://vps.roveyy.com)
+[![Telegram @vps_leida](https://img.shields.io/badge/Telegram-@vps__leida-26A5E4?logo=telegram&logoColor=white)](https://t.me/vps_leida)
+[![RSS Restock Feed](https://img.shields.io/badge/RSS-Restock%20Feed-f97316?logo=rss&logoColor=white)](https://vps.roveyy.com/rss.xml)
 
 An open-source, real-time VPS inventory radar and route selection guide for developers, DevOps engineers, and homelab builders. Track live availability across **19 VPS providers** (including **RackNerd, CloudCone, ColoCrossing, DediRock, GreenCloudVPS, BandwagonHost, DMIT, ZgoVPS, V.PS, VMISS, LisaHost**), compare normalized monthly pricing, check IP datacenter/residential purity, and automate restock alerts with zero third-party dependencies.
 
@@ -14,6 +19,7 @@ An open-source, real-time VPS inventory radar and route selection guide for deve
 > - **Daily Auto-Updated Stock Leaderboard**: [`LIVE-STOCK.md`](./LIVE-STOCK.md) — Regenerated daily at `00:00 UTC` via GitHub Actions from live API data.
 > - **IP Purity & ASN Checker**: [`https://vps.roveyy.com/#/ip`](https://vps.roveyy.com/#/ip) — Free instant check for datacenter vs. residential/ISP classification on any IPv4/IPv6.
 > - **RSS 2.0 Restock Feed**: [`https://vps.roveyy.com/rss.xml`](https://vps.roveyy.com/rss.xml) — Latest 50 restock events, ready for [`scripts/rss_restock_notifier.py`](./scripts/rss_restock_notifier.py).
+> - **3-Min Embed, Webhook & Dynamic Badges Kit**: [**Self-Serve Integration Guide**](./guides/embed-and-webhook-guide.md#english-integration-guide) — Zero-cost RSS/Discord/Telegram/Feishu/DingTalk/WeCom alerts & live Shields.io badges.
 > - **Telegram Budget Alert Channel**: [@vps_leida](https://t.me/vps_leida) — Curated high-value restocks (anti-spam filtered), plus custom 1-on-1 alerts via [@vps_roveyy_bot](https://t.me/vps_roveyy_bot).
 > - **LLM / AI Index**: [`https://vps.roveyy.com/llms.txt`](https://vps.roveyy.com/llms.txt) · [`https://vps.roveyy.com/llms-full.txt`](https://vps.roveyy.com/llms-full.txt)
 
@@ -74,13 +80,15 @@ This repository includes pure Python Standard Library tools so you can self-host
 
 ### 4.1 Real-Time Restock Notifier (`scripts/rss_restock_notifier.py`)
 
-Poll [`https://vps.roveyy.com/rss.xml`](https://vps.roveyy.com/rss.xml) and filter by provider, route keyword, or monthly price cap (`--max-price`), pushing matches to your own Telegram Bot (`TG_BOT_TOKEN` / `TG_CHAT_ID`) or any JSON webhook (`NOTIFY_WEBHOOK_URL`):
+Poll [`https://vps.roveyy.com/rss.xml`](https://vps.roveyy.com/rss.xml) and filter by provider, route keyword, or monthly price cap (`--max-price`), pushing matches to your own Telegram Bot (`TG_BOT_TOKEN` / `TG_CHAT_ID`) or auto-formatted **Discord / Feishu / DingTalk / WeCom / Bark / generic JSON webhooks** (`NOTIFY_WEBHOOK_URL`), with built-in attribution linking back to `https://vps.roveyy.com` & `@vps_leida`:
 
 ```bash
 git clone https://github.com/guyang693-sys/vpsroveyy.git && cd vpsroveyy
 # Dry run: filter DMIT or BandwagonHost restocks under $30/mo
 python scripts/rss_restock_notifier.py --providers DMIT,BANDWAGONHOST --max-price 30 --once --dry-run
 ```
+
+👉 Full copy-paste examples (including GitHub Actions serverless cron & live Shields.io README badges): [**Embed, Webhook & Badges Guide**](./guides/embed-and-webhook-guide.md#english-integration-guide).
 
 ### 4.2 Daily Stock Leaderboard Generator (`scripts/generate_live_stock.py`)
 

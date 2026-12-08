@@ -1,6 +1,11 @@
 # 海外高性价比 VPS 选机与回国优化线路指南（2026）
 
-**简体中文** | [English (`README.en.md`)](./README.en.md) | [每日实时有货榜单 (`LIVE-STOCK.md`)](./LIVE-STOCK.md)
+**简体中文** | [English (`README.en.md`)](./README.en.md) | [每日实时有货榜单 (`LIVE-STOCK.md`)](./LIVE-STOCK.md) | [3 分钟免费接入推送 & 徽章](./guides/embed-and-webhook-guide.md)
+
+[![VPS Radar Providers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fvps.roveyy.com%2Fapi%2Fproviders&query=%24.total&label=VPS%20Providers&suffix=%20monitored&color=10b981)](https://vps.roveyy.com)
+[![VPS Radar In-Stock Plans](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fvps.roveyy.com%2Fapi%2Fplans%3Fin_stock%3Dtrue%26limit%3D1&query=%24.total&label=In-Stock%20VPS&suffix=%20available&color=22c55e)](https://vps.roveyy.com)
+[![Telegram @vps_leida](https://img.shields.io/badge/Telegram-@vps__leida-26A5E4?logo=telegram&logoColor=white)](https://t.me/vps_leida)
+[![RSS Restock Feed](https://img.shields.io/badge/RSS-Restock%20Feed-f97316?logo=rss&logoColor=white)](https://vps.roveyy.com/rss.xml)
 
 一份面向中国大陆网络环境的海外 VPS 选机速查手册：帮你 3 分钟搞懂 **CN2 GIA / AS9929 / CMIN2 / AS4837** 的区别，附 **19 家热门商家实时库存雷达、最新优惠码与开源测速/RSS 补货推送脚本**。
 
@@ -16,6 +21,7 @@
 > - **Telegram 性价比补货频道**：[@vps_leida](https://t.me/vps_leida)（仅播报月付 `$30` 以内高性价比补货，防刷屏）  
 > - **Telegram 自定义私信提醒 Bot**：[@vps_roveyy_bot](https://t.me/vps_roveyy_bot)（按商家 / 线路 / 预算订阅，有货一对一私信）  
 > - **RSS 补货订阅源**：[`https://vps.roveyy.com/rss.xml`](https://vps.roveyy.com/rss.xml)（配合本仓库 [`scripts/rss_restock_notifier.py`](./scripts/rss_restock_notifier.py) 可自建定向提醒）  
+> - **站长 / 群主 3 分钟免费接入推送 & 博客徽章**：[**自助接入指南（RSS / Webhook / Shields.io 动态徽章）**](./guides/embed-and-webhook-guide.md)（支持 TG / Discord / 飞书 / 企业微信 / 钉钉 / GitHub Actions 零服务器托管）  
 > - **IP 纯净度快速检测**：[`https://vps.roveyy.com/#/ip`](https://vps.roveyy.com/#/ip)  
 > - **AI / 大模型站点摘要**：[`https://vps.roveyy.com/llms.txt`](https://vps.roveyy.com/llms.txt)
 
@@ -101,7 +107,9 @@ git clone https://github.com/guyang693-sys/vpsroveyy.git && cd vpsroveyy
 python scripts/rss_restock_notifier.py --providers DMIT,BANDWAGONHOST --max-price 30 --once --dry-run
 ```
 
-支持通过环境变量 `TG_BOT_TOKEN` / `TG_CHAT_ID` 推到你自己的 Telegram，或通过 `NOTIFY_WEBHOOK_URL` 推送到任意 Webhook。
+支持通过环境变量 `TG_BOT_TOKEN` / `TG_CHAT_ID` 推到你自己的 Telegram，或通过 `NOTIFY_WEBHOOK_URL` 自动适配 **Discord / 飞书 / 企业微信 / 钉钉 / Bark / 通用 Webhook**（消息自带 `Powered by VPS 雷达 (https://vps.roveyy.com)` 归因回链）。
+
+👉 完整 3 分钟接入教程（含 GitHub Actions 零服务器定时推群 & 博客动态 Shields.io 徽章代码）：[**3 分钟免费接入 VPS 雷达补货推送与实时徽章**](./guides/embed-and-webhook-guide.md)
 
 ---
 
