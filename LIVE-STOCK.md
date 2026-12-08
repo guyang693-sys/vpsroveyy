@@ -2,7 +2,7 @@
 
 [简体中文指南](./README.md) | [English README](./README.en.md) | [在线实时看板](https://vps.roveyy.com/)
 
-> ⏱️ **最近数据快照**：`2026-12-08 17:32 UTC`（由 GitHub Actions 每天 `00:00 UTC` 自动拉取 `https://vps.roveyy.com/api/plans?in_stock=true&limit=1500` 与 `/api/providers` 生成）  
+> ⏱️ **最近数据快照**：`2026-12-08 17:48 UTC`（由 GitHub Actions 每天 `00:00 UTC` 自动拉取 `https://vps.roveyy.com/api/plans?in_stock=true&limit=1500` 与 `/api/providers` 生成）  
 > 📊 **全站实时规模**：监控 **19** 家商家 · 收录 **1,150** 款套餐 · 当前在售 **509** 款 · 最低折算月价 **$0.35/月**  
 > 🔔 **秒级补货订阅**：[TG 性价比频道 @vps_leida](https://t.me/vps_leida) · [一对一私信 Bot @vps_roveyy_bot](https://t.me/vps_roveyy_bot) · [RSS 订阅源](https://vps.roveyy.com/rss.xml) · [IP 纯净度检测](https://vps.roveyy.com/#/ip)
 
