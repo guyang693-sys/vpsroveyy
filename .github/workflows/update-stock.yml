@@ -1,0 +1,37 @@
+name: Update Live VPS Stock
+
+on:
+  schedule:
+    # 每天 UTC 00:00 自动拉取 https://vps.roveyy.com 实时库存并更新榜单
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stock:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate LIVE-STOCK.md and refresh README stats
+        run: python scripts/generate_live_stock.py
+
+      - name: Commit and push changes if any
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add LIVE-STOCK.md README.md README.en.md
+          if git diff --cached --quiet; then
+            echo "No inventory or README changes detected; skipping commit."
+          else
+            git commit -m "chore: update live VPS stock and README stats ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi

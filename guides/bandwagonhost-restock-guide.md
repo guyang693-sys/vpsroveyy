@@ -43,6 +43,6 @@ python scripts/rss_restock_notifier.py --providers BANDWAGONHOST --max-price 15 
 
 ## 四、抢购注意事项
 
-1. **记得叠用优惠码**：搬瓦工结账时几乎常年有官方循环折扣码（如 `BWHCGLUKKB` 等），下单前可在 [搬瓦工专页](https://vps.roveyy.com/provider/bandwagonhost) 核对当前收录优惠码。
+1. **下单前核对最新可用优惠码**：搬瓦工的官方优惠码具有阶段性与时效性（历史老折扣码已陆续失效），下单前建议先打开 [搬瓦工专页](https://vps.roveyy.com/provider/bandwagonhost) 核对当前是否收录到实时验证有效的新优惠码，避免填写过期码报错。
 2. **先登录再点购物车直达链**：抢限量版时先在官网保持登录状态，收到监控通知后直接点套餐对应直达链接，可省去重新验证登录的时间。
 3. **机房可迁移特性**：部分 CN2 GIA-E 系列支持在后台自主切换 DC6 / DC9 / 日本软银 / 荷兰 9929 等机房，买前看清套餐详情里的可用机房列表。

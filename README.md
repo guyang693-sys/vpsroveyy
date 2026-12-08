@@ -1,10 +1,18 @@
 # 海外高性价比 VPS 选机与回国优化线路指南（2026）
 
+**简体中文** | [English (`README.en.md`)](./README.en.md) | [每日实时有货榜单 (`LIVE-STOCK.md`)](./LIVE-STOCK.md)
+
 一份面向中国大陆网络环境的海外 VPS 选机速查手册：帮你 3 分钟搞懂 **CN2 GIA / AS9929 / CMIN2 / AS4837** 的区别，附 **19 家热门商家实时库存雷达、最新优惠码与开源测速/RSS 补货推送脚本**。
+
+<!-- LIVE_STATS_START -->
+> 📊 **实时库存快照**（自动同步于 `2026-12-08 17:32 UTC`）：当前实时监控 **19** 家商家、**1,150** 款套餐，其中 **509** 款在售（最低折算 **$0.35/月**；CN2 GIA 在售 **22** 款 / AS9929 **19** 款 / CMIN2 **5** 款 / 双 ISP 住宅 **120** 款）
+> 👉 查看今日完整在售排行与线路分类清单：[**LIVE-STOCK.md（每日 UTC 00:00 自动更新）**](./LIVE-STOCK.md)
+<!-- LIVE_STATS_END -->
 
 > 🔔 **实时库存、专题指南与秒级补货工具**  
 > - **在线雷达看板**：[https://vps.roveyy.com](https://vps.roveyy.com)（实时监控 19 家商家上千款套餐，支持按地区 / 线路 / 预算筛选、折算月价与横向对比）  
-> - **热门单商家补货专题**：[DMIT（大妈）补货监控与抢购指南](./guides/dmit-restock-guide.md) · [搬瓦工限量版补货监控指南](./guides/bandwagonhost-restock-guide.md)  
+> - **热门单商家实测与补货专题**：[DMIT 补货指南](./guides/dmit-restock-guide.md) · [搬瓦工限量版指南](./guides/bandwagonhost-restock-guide.md) · [RackNerd 低价年付指南](./guides/racknerd-vps-guide.md) · [ZgoVPS 选机指南](./guides/zgovps-vps-guide.md) · [丽萨主机双 ISP 指南](./guides/lisahost-vps-guide.md)  
+> - **每日自动更新榜单**：[`LIVE-STOCK.md`](./LIVE-STOCK.md)（每天 UTC 00:00 由 GitHub Actions 自动同步实时有货排行与线路分类）  
 > - **Telegram 性价比补货频道**：[@vps_leida](https://t.me/vps_leida)（仅播报月付 `$30` 以内高性价比补货，防刷屏）  
 > - **Telegram 自定义私信提醒 Bot**：[@vps_roveyy_bot](https://t.me/vps_roveyy_bot)（按商家 / 线路 / 预算订阅，有货一对一私信）  
 > - **RSS 补货订阅源**：[`https://vps.roveyy.com/rss.xml`](https://vps.roveyy.com/rss.xml)（配合本仓库 [`scripts/rss_restock_notifier.py`](./scripts/rss_restock_notifier.py) 可自建定向提醒）  
@@ -77,6 +85,9 @@
 👉 针对热门商家的专项攻略：
 - [DMIT（大妈）补货监控与选机抢购指南](./guides/dmit-restock-guide.md)
 - [搬瓦工（BandwagonHost）限量版补货监控与抢购指南](./guides/bandwagonhost-restock-guide.md)
+- [RackNerd VPS 实测选机与低价年付避坑指南](./guides/racknerd-vps-guide.md)
+- [ZgoVPS（ZGO）选机与高频补货蹲守指南](./guides/zgovps-vps-guide.md)
+- [LisaHost（丽萨主机）双 ISP 住宅 IP 选机与纯净度实战指南](./guides/lisahost-vps-guide.md)
 
 ---
 

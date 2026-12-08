@@ -1,0 +1,245 @@
+# VPS 雷达实时有货库存排行榜与线路清单（Live Stock）
+
+[简体中文指南](./README.md) | [English README](./README.en.md) | [在线实时看板](https://vps.roveyy.com/)
+
+> ⏱️ **最近数据快照**：`2026-12-08 17:32 UTC`（由 GitHub Actions 每天 `00:00 UTC` 自动拉取 `https://vps.roveyy.com/api/plans?in_stock=true&limit=1500` 与 `/api/providers` 生成）  
+> 📊 **全站实时规模**：监控 **19** 家商家 · 收录 **1,150** 款套餐 · 当前在售 **509** 款 · 最低折算月价 **$0.35/月**  
+> 🔔 **秒级补货订阅**：[TG 性价比频道 @vps_leida](https://t.me/vps_leida) · [一对一私信 Bot @vps_roveyy_bot](https://t.me/vps_roveyy_bot) · [RSS 订阅源](https://vps.roveyy.com/rss.xml) · [IP 纯净度检测](https://vps.roveyy.com/#/ip)
+
+---
+
+## 一、全部监控商家实时库存总览
+
+> 点击商家名称即可直达 `vps.roveyy.com` 查看该商家完整参数、可用优惠码、近 30 天补货记录与购买入口（部分商家链接含联盟推广参数）。
+
+| 商家 (Provider) | 总收录 | 当前在售 | 最低在售月价 | 抓取通道 | 巡检状态 | 专题指南 |
+| :--- | ---: | ---: | ---: | :---: | :---: | :--- |
+| [绿云](https://vps.roveyy.com/provider/greencloudvps) (`greencloudvps`) | 362 | 121 | **$2.92/月** | `httpx` | 🟢 正常 | — |
+| [丽萨主机](https://vps.roveyy.com/provider/lisahost) (`lisahost`) | 125 | 110 | **$3.46/月** | `httpx` | 🟢 正常 | [选机指南](./guides/lisahost-vps-guide.md) |
+| [春风云](https://vps.roveyy.com/provider/chunfengyun) (`chunfengyun`) | 54 | 46 | **$0.35/月** | `httpx` | 🟢 正常 | — |
+| [PanStar](https://vps.roveyy.com/provider/panstar) (`panstar`) | 120 | 36 | **$2.99/月** | `curl_cffi` | 🟢 正常 | — |
+| [VMISS](https://vps.roveyy.com/provider/vmiss) (`vmiss`) | 58 | 36 | **$1.81/月** | `flaresolverr` | 🟢 正常 | — |
+| [HHOST](https://vps.roveyy.com/provider/hhost) (`hhost`) | 24 | 24 | **$3.00/月** | `httpx` | 🟢 正常 | — |
+| [DediRock](https://vps.roveyy.com/provider/dedirock) (`dedirock`) | 26 | 20 | **$1.07/月** | `flaresolverr` | 🟢 正常 | — |
+| [ZGO](https://vps.roveyy.com/provider/zgovps) (`zgovps`) | 27 | 20 | **$3.75/月** | `httpx` | 🟢 正常 | [选机指南](./guides/zgovps-vps-guide.md) |
+| [V.PS](https://vps.roveyy.com/provider/vps_hosting) (`vps_hosting`) | 93 | 18 | **$7.55/月** | `httpx` | 🟢 正常 | — |
+| [搬瓦工 BandwagonHost](https://vps.roveyy.com/provider/bandwagonhost) (`bandwagonhost`) | 17 | 17 | **$8.33/月** | `httpx` | 🟡 重试中（保留缓存） | [选机指南](./guides/bandwagonhost-restock-guide.md) |
+| [GoMami](https://vps.roveyy.com/provider/gomami) (`gomami`) | 13 | 13 | **$29.00/月** | `flaresolverr` | 🟢 正常 | — |
+| [ANDNODE](https://vps.roveyy.com/provider/andnode) (`andnode`) | 39 | 11 | **$2.21/月** | `httpx` | 🟢 正常 | — |
+| [DMIT](https://vps.roveyy.com/provider/dmit) (`dmit`) | 81 | 9 | **$3.08/月** | `flaresolverr` | 🟢 正常 | [选机指南](./guides/dmit-restock-guide.md) |
+| [云悠 YUNYOO](https://vps.roveyy.com/provider/yunyoo) (`yunyoo`) | 65 | 8 | **$2.22/月** | `httpx` | 🟢 正常 | — |
+| [CloudCone](https://vps.roveyy.com/provider/cloudcone) (`cloudcone`) | 6 | 6 | **$2.33/月** | `httpx` | 🟢 正常 | — |
+| [RackNerd](https://vps.roveyy.com/provider/racknerd) (`racknerd`) | 6 | 6 | **$1.83/月** | `httpx` | 🟢 正常 | [选机指南](./guides/racknerd-vps-guide.md) |
+| [ColoCrossing](https://vps.roveyy.com/provider/colocrossing) (`colocrossing`) | 6 | 4 | **$3.95/月** | `curl_cffi` | 🟢 正常 | — |
+| [闪盾VPS](https://vps.roveyy.com/provider/shandun) (`shandun`) | 11 | 3 | **$4.99/月** | `httpx` | 🟢 正常 | — |
+| [VMRack](https://vps.roveyy.com/provider/vmrack) (`vmrack`) | 17 | 1 | **$66.00/月** | `httpx` | 🟢 正常 | — |
+
+---
+
+## 二、全库高性价比有货排行榜 Top 25（按折算月价从低到高）
+
+> 说明：所有年付/季付/半年付套餐均已统一折算为**月均价（USD）**，方便直接横向比价。
+
+| # | 商家 | 套餐名称 | 机房 / 地区 | 配置 (CPU/内存/盘/流量) | 线路 | 折算月价 | 周期 |
+| :---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- |
+| 1 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 香港EP年费版 | 中国香港 · 亚太 | 1000M | 三网 CN2 | **$0.35/月** | Semi-Annually |
+| 2 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 香港宝塔主机年费版 | 中国香港 · 亚太 | 512M | 三网 CN2 | **$0.35/月** | Semi-Annually |
+| 3 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | Promo 2 GB KVM VPS LA | 美国洛杉矶 · 北美 | 1C / 2G / 30G / 2T 流量 | PROMO VPS LA | **$1.07/月** | Annually |
+| 4 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | Promo 2 GB KVM VPS NY | 美国纽约州布法罗 · 北美 | 1C / 2G / 30G / 2T 流量 | PROMO VPS NY | **$1.07/月** | Annually |
+| 5 | [VMISS](https://vps.roveyy.com/provider/vmiss) | CN.HK.INTL.Basic | 中国香港 · 亚太 | 1C / 1G / 10G / 1000G 流量 | 香港国际 BGP | **$1.81/月** | Annually |
+| 6 | [RACKNERD](https://vps.roveyy.com/provider/racknerd) | 1 GB KVM VPS | Deploy in Multiple Locations | 1C / 1G / 20G / 3T 流量 | 普通线路 | **$1.83/月** | annually |
+| 7 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | Promo Performance VPS NY Core | 美国纽约州布法罗 · 北美 | 1C / 30G / 2T 流量 | PROMO Performance | **$2.07/月** | Annually |
+| 8 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 香港 2H2G | 中国香港 · 亚太 | 2C / 2G / 20G | 香港特惠 | **$2.08/月** | Monthly |
+| 9 | [ANDNODE](https://vps.roveyy.com/provider/andnode) | 香港云-双十一B型 | 活动区 · 亚太 | 3C / 3G / 40G / 500G 流量 | 活动特惠 | **$2.21/月** | Monthly |
+| 10 | [YUNYOO](https://vps.roveyy.com/provider/yunyoo) | 美国堪萨斯 TCVM - Mini | 美国堪萨斯 · 北美 | 1C / 1G / 100G / 4T 流量 | 国际大带宽 | **$2.22/月** | Monthly |
+| 11 | [ANDNODE](https://vps.roveyy.com/provider/andnode) | 香港轻量-A型 | 中国香港 · 亚太 | 2C / 2G / 30G / 500G 流量 | 轻量云 | **$2.22/月** | Monthly |
+| 12 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 年付特惠 - A | 中国香港/美国 · 亚太 | 4C / 4G / 60G | 年付特惠 | **$2.30/月** | Annually |
+| 13 | [CLOUDCONE](https://vps.roveyy.com/provider/cloudcone) | SSD VPS 1 | Datacenters in USA | 2C / 1G / 30G / 4T 流量 | — | **$2.33/月** | — |
+| 14 | [RACKNERD](https://vps.roveyy.com/provider/racknerd) | 2.5 GB KVM VPS | Deploy in Multiple Locations | 2C / 2.5G / 30G / 6T 流量 | 普通线路 | **$2.33/月** | annually |
+| 15 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | 4K Write 256 GB NY | 美国 · 北美 | 1C / 2G / 256G / 2T 流量 | 4K Write Sensation | **$2.42/月** | Annually |
+| 16 | [ANDNODE](https://vps.roveyy.com/provider/andnode) | 香港云-标准型 | 中国香港 · 亚太 | 2C / 2G / 30G | 香港云 | **$2.50/月** | Monthly |
+| 17 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国 4H4G 60M | 美国 · 北美 | 4C / 4G / 50G | 美国特惠 | **$2.64/月** | Monthly |
+| 18 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 香港 4H4G 10M | 中国香港 · 亚太 | 4C / 4G / 50G | 香港特惠 | **$2.64/月** | Monthly |
+| 19 | [ANDNODE](https://vps.roveyy.com/provider/andnode) | 香港云-双十一C型 | 活动区 · 亚太 | 4C / 4G / 50G / 500G 流量 | 活动特惠 | **$2.76/月** | Monthly |
+| 20 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国精品网-A型 | 美国 · 北美 | 2C / 2G / 30G | CN2 GIA | **$2.78/月** | Monthly |
+| 21 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 香港BGP大带宽 - A型 | 中国香港 · 亚太 | 2C / 2G / 30G | BGP 大带宽 | **$2.78/月** | Monthly |
+| 22 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 香港CN2 - A型 | 中国香港 · 亚太 | 2C / 2G / 30G | CN2 | **$2.78/月** | Monthly |
+| 23 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 香港CN2 - A型 - A | 中国香港 · 亚太 | 2C / 2G / 30G | CN2 | **$2.78/月** | Monthly |
+| 24 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 香港优化高防 - A型 | 中国香港 · 亚太 | 2C / 2G / 30G | CN2 高防 | **$2.78/月** | Monthly |
+| 25 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | Promo Performance VPS NY Plus | 美国纽约州布法罗 · 北美 | 1C / 40G / 4T 流量 | PROMO Performance | **$2.91/月** | Annually |
+
+---
+
+## 三、口碑主力商家（T0 / T1）精选在售榜
+
+> 聚焦社区长期口碑与续费稳定性较高的核心商家（搬瓦工、DMIT、RackNerd、ZgoVPS、LisaHost、CloudCone、绿云、V.PS、VMISS），每家选取当前在售最低价代表款。
+
+| # | 商家 | 套餐名称 | 机房 / 地区 | 配置 (CPU/内存/盘/流量) | 线路 | 折算月价 | 周期 |
+| :---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- |
+| 1 | [VMISS](https://vps.roveyy.com/provider/vmiss) | CN.HK.INTL.Basic | 中国香港 · 亚太 | 1C / 1G / 10G / 1000G 流量 | 香港国际 BGP | **$1.81/月** | Annually |
+| 2 | [RACKNERD](https://vps.roveyy.com/provider/racknerd) | 1 GB KVM VPS | Deploy in Multiple Locations | 1C / 1G / 20G / 3T 流量 | 普通线路 | **$1.83/月** | annually |
+| 3 | [CLOUDCONE](https://vps.roveyy.com/provider/cloudcone) | SSD VPS 1 | Datacenters in USA | 2C / 1G / 30G / 4T 流量 | — | **$2.33/月** | — |
+| 4 | [RACKNERD](https://vps.roveyy.com/provider/racknerd) | 2.5 GB KVM VPS | Deploy in Multiple Locations | 2C / 2.5G / 30G / 6T 流量 | 普通线路 | **$2.33/月** | annually |
+| 5 | [GREENCLOUDVPS](https://vps.roveyy.com/provider/greencloudvps) | EPYCCA-2 | 欧洲/美国多区 · 欧洲 | 2C / 3G / 35G / 5T 流量 | 普通线路 | **$2.92/月** | Annually |
+| 6 | [GREENCLOUDVPS](https://vps.roveyy.com/provider/greencloudvps) | EPYCUT-2 | 欧洲/美国多区 · 欧洲 | 2C / 3G / 35G / 5T 流量 | 普通线路 | **$2.92/月** | Annually |
+| 7 | [RACKNERD](https://vps.roveyy.com/provider/racknerd) | 2 GB KVM VPS | Deploy in Multiple Locations | 2C / 2G / 35G / 5T 流量 | 普通线路 | **$3.00/月** | annually |
+| 8 | [DMIT](https://vps.roveyy.com/provider/dmit) | HKG.AS3.T1.WEE | 中国香港 HKG · 亚太 | 1C / 1G / 20G / 1000G 流量 | Tier 1 | **$3.08/月** | Annually |
+| 9 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国9929精品网 - 美国原生ip | 美国 · 北美 | 1C / 1G / 10G / 400G 流量 | 年付特价 | **$3.46/月** | Annually |
+| 10 | [VMISS](https://vps.roveyy.com/provider/vmiss) | CN.HK.INTL.Core | 中国香港 · 亚太 | 1C / 1G / 15G / 1.95T 流量 | 香港国际 BGP | **$3.62/月** | Annually |
+| 11 | [VMISS](https://vps.roveyy.com/provider/vmiss) | KR.SEL.INTL.Basic | 韩国首尔 · 亚太 | 1C / 1G / 10G / 300G 流量 | 韩国国际 | **$3.62/月** | Monthly |
+| 12 | [GREENCLOUDVPS](https://vps.roveyy.com/provider/greencloudvps) | IL10GbpsStorage-1 | 欧洲/美国多区 · 欧洲 | 40C / 3G / 0.01G 流量 | 普通线路 | **$3.75/月** | Annually |
+| 13 | [GREENCLOUDVPS](https://vps.roveyy.com/provider/greencloudvps) | NY10GbpsStorage-1 | 欧洲/美国多区 · 欧洲 | 40C / 3G / 0.01G 流量 | 普通线路 | **$3.75/月** | Annually |
+| 14 | [ZGOVPS](https://vps.roveyy.com/provider/zgovps) | DE Frankfurt AMD VPS - Specials - Starter | 德国 · 欧洲 | 1C / 1G / 10G / 1T 流量 | 特惠 | **$3.75/月** | Annually |
+| 15 | [CLOUDCONE](https://vps.roveyy.com/provider/cloudcone) | SSD VPS 2 | Datacenters in USA | 4C / 2G / 60G / 7T 流量 | — | **$3.83/月** | — |
+| 16 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】美国4837特价年付版 | 美国 · 北美 | 1C / 1G / 10G / 600G 流量 | 4837 不限流量 | **$4.62/月** | Annually |
+| 17 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】美国纽约双isp家宽住宅原生VPS - 特价年付版 | 美国纽约 · 北美 | 1C / 1G / 10G / 600G 流量 | 大带宽 不限流量 | **$4.62/月** | Annually |
+| 18 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】美国芝加哥双isp家宽住宅原生VPS - 特价年付版 | 美国芝加哥 · 北美 | 1C / 1G / 10G / 600G 流量 | 大带宽 不限流量 | **$4.62/月** | Annually |
+| 19 | [ZGOVPS](https://vps.roveyy.com/provider/zgovps) | HongKong AMD VPS - Specials - Starter | 多区 · 北美 | — | 特惠 | **$4.83/月** | Annually |
+| 20 | [ZGOVPS](https://vps.roveyy.com/provider/zgovps) | Los Angeles ISP VPS - Specials - Starter | 多区 · 北美 | — | 特惠 | **$4.83/月** | Annually |
+| 21 | [RACKNERD](https://vps.roveyy.com/provider/racknerd) | 4 GB KVM VPS | Deploy in Multiple Locations | 3C / 4G / 60G / 7T 流量 | 普通线路 | **$5.00/月** | annually |
+| 22 | [ZGOVPS](https://vps.roveyy.com/provider/zgovps) | Starter | 日本大阪 · 亚太 | — | 高性能 | **$5.33/月** | Quarterly |
+| 23 | [CLOUDCONE](https://vps.roveyy.com/provider/cloudcone) | SSD VPS 3 | Datacenters in USA | 6C / 3G / 90G / 8.5T 流量 | — | **$5.75/月** | — |
+| 24 | [VMISS](https://vps.roveyy.com/provider/vmiss) | CN.HK.INTL.Pro | 中国香港 · 亚太 | 1C / 2G / 20G / 2.93T 流量 | 香港国际 BGP | **$6.52/月** | Semi-Annually |
+| 25 | [DMIT](https://vps.roveyy.com/provider/dmit) | HKG.AS3.T1.TINY | 中国香港 HKG · 亚太 | 1C / 1G / 20G / 1.95T 流量 | Tier 1 | **$6.90/月** | Monthly |
+| 26 | [VPS_HOSTING](https://vps.roveyy.com/provider/vps_hosting) | Starter | 中国香港 · 亚太 | 2C / 1G / 20G / 1T 流量 | Cloud KVM | **$7.55/月** | Monthly |
+| 27 | [VPS_HOSTING](https://vps.roveyy.com/provider/vps_hosting) | Starter | 德国杜塞尔多夫 · 欧洲 | 2C / 1G / 20G / 1T 流量 | Cloud KVM | **$7.55/月** | Monthly |
+| 28 | [VPS_HOSTING](https://vps.roveyy.com/provider/vps_hosting) | Starter | 爱沙尼亚塔林 · 欧洲 | 2C / 1G / 20G / 1T 流量 | Cloud KVM | **$7.55/月** | Monthly |
+| 29 | [VPS_HOSTING](https://vps.roveyy.com/provider/vps_hosting) | Starter | 美国纽约 · 北美 | 2C / 1G / 20G / 1T 流量 | Cloud KVM | **$7.55/月** | Monthly |
+| 30 | [CLOUDCONE](https://vps.roveyy.com/provider/cloudcone) | SSD VPS 4 | Datacenters in USA | 8C / 4G / 120G / 10T 流量 | — | **$7.66/月** | — |
+
+---
+
+## 四、按回国优化线路与场景分类清单
+
+### 4.1 CN2 GIA 精品回国路线（电信主力 / 晚高峰极稳）
+
+共 **22** 款在售 · 👉 [查看 CN2 GIA 专页](https://vps.roveyy.com/lines/cn2-gia)
+
+| # | 商家 | 套餐名称 | 机房 / 地区 | 配置 (CPU/内存/盘/流量) | 线路 | 折算月价 | 周期 |
+| :---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- |
+| 1 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国精品网-A型 | 美国 · 北美 | 2C / 2G / 30G | CN2 GIA | **$2.78/月** | Monthly |
+| 2 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国精品网-B型 | 美国 · 北美 | 2C / 4G / 50G | CN2 GIA | **$3.47/月** | Monthly |
+| 3 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国精品网-C型 | 美国 · 北美 | 4C / 4G / 60G | CN2 GIA | **$3.75/月** | Monthly |
+| 4 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国精品网-D型 | 美国 · 北美 | 4C / 9G / 60G | CN2 GIA | **$4.86/月** | Monthly |
+| 5 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国精品网-E型 | 美国 · 北美 | 8C / 8G / 90G | CN2 GIA | **$7.64/月** | Monthly |
+| 6 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国CERA CN2高防 - 进阶版 | 美国 · 北美 | 2C / 2G / 20G / 1.17T 流量 | CERA 高防 CN2 GIA | **$11.85/月** | Quarterly |
+| 7 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国精品网-G型 | 美国 · 北美 | 16C / 16G / 100G | CN2 GIA | **$15.97/月** | Monthly |
+| 8 | [BANDWAGONHOST](https://vps.roveyy.com/provider/bandwagonhost) | SPECIAL 40G KVM PROMO V5 - CN2 GIA ECOMMERCE | USCA_6, JPOS_1, USCA_9, USCA_SJC5, CABC_6, USCA_2, USCA_FMT, USNY_6, CABC_1, EUNL_2, EUNL_9, AEDXB_1, USNY_8, EUNL_1, JPTY_1 · 北美 | 3C / 2G / 40G / 1.95T 流量 | CN2 GIA | **$25.00/月** | — |
+| 9 | [VMISS](https://vps.roveyy.com/provider/vmiss) | US.LA.CN2.Elite | 美国洛杉矶 · 北美 | 2C / 4G / 40G / 1.56T 流量 | CN2 GIA | **$27.54/月** | Monthly |
+| 10 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国精品网 - H型 | 美国 · 北美 | 32C / 32G / 160G | CN2 GIA | **$35.14/月** | Monthly |
+| 11 | [DMIT](https://vps.roveyy.com/provider/dmit) | HKG.AS3.Pro.TINY | 中国香港 HKG · 亚太 | 1C / 1G / 20G / 500G 流量 | CN2 GIA | **$39.90/月** | Monthly |
+| 12 | [BANDWAGONHOST](https://vps.roveyy.com/provider/bandwagonhost) | SPECIAL 40G KVM PROMO V5 - OSAKA CN2 GIA | JPOS_6 · 亚太 | 2C / 2G / 40G / 500G 流量 | CN2 GIA | **$41.67/月** | — |
+| 13 | [BANDWAGONHOST](https://vps.roveyy.com/provider/bandwagonhost) | SPECIAL 40G KVM PROMO V5 - SINGAPORE CN2 GIA | SG_8 · 亚太 | 2C / 2G / 40G / 500G 流量 | CN2 GIA | **$41.67/月** | — |
+| 14 | [BANDWAGONHOST](https://vps.roveyy.com/provider/bandwagonhost) | SPECIAL 80G KVM PROMO V5 - CN2 GIA ECOMMERCE | USCA_6, JPOS_1, USCA_9, USCA_SJC5, CABC_6, USCA_2, USCA_FMT, USNY_6, CABC_1, EUNL_2, EUNL_9, AEDXB_1, USNY_8, EUNL_1, JPTY_1 · 北美 | 4C / 4G / 80G / 2.93T 流量 | CN2 GIA | **$45.83/月** | — |
+| 15 | [VMISS](https://vps.roveyy.com/provider/vmiss) | US.LA.CN2.Ultra | 美国洛杉矶 · 北美 | 4C / 8G / 80G / 2.73T 流量 | CN2 GIA | **$54.35/月** | Monthly |
+
+### 4.2 AS9929 联通精品路线（三网高性价比优化）
+
+共 **19** 款在售 · 👉 [查看 AS9929 专页](https://vps.roveyy.com/lines/9929)
+
+| # | 商家 | 套餐名称 | 机房 / 地区 | 配置 (CPU/内存/盘/流量) | 线路 | 折算月价 | 周期 |
+| :---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- |
+| 1 | [SHANDUN](https://vps.roveyy.com/provider/shandun) | US 4837 GTT ISP | 美国 · 北美 | — | CN2/9929/4837 | **$4.99/月** | 1个月 |
+| 2 | [SHANDUN](https://vps.roveyy.com/provider/shandun) | US 9929 GTT ISP | 美国 · 北美 | — | CN2/9929/4837 | **$4.99/月** | 1个月 |
+| 3 | [SHANDUN](https://vps.roveyy.com/provider/shandun) | US 9929 NTT ISP | 美国 · 北美 | — | CN2/9929/4837 | **$4.99/月** | 1个月 |
+| 4 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】美国9929精品网络双ISP住宅IP VPS - 特价年付版 | 美国 · 北美 | 1C / 1G / 10G / 600G 流量 | 9929 双ISP住宅 | **$5.78/月** | Annually |
+| 5 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 德国9929精品网络双栈双原生IP VPS - 特价年付版 | 德国 · 欧洲 | 1C / 1G / 10G / 600G 流量 | 9929 双原生 | **$5.78/月** | Annually |
+| 6 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国精品网络- 基础版 | 美国 · 北美 | 1C / 1G / 20G / 1.95T 流量 | 9929 原生IP | **$6.11/月** | Quarterly |
+| 7 | [YUNYOO](https://vps.roveyy.com/provider/yunyoo) | 洛杉矶C.Std.B - Ultra | 美国洛杉矶 · 北美 | 8C / 8G / 200G | CMIN2+9929 宽带 | **$9.17/月** | Monthly |
+| 8 | [YUNYOO](https://vps.roveyy.com/provider/yunyoo) | 洛杉矶C.Std.T - Ultra | 美国洛杉矶 · 北美 | 8C / 16G / 200G / 1T 流量 | CMIN2+9929 | **$9.17/月** | Monthly |
+| 9 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国9929精品网络双ISP住宅IP VPS - 精简版 | 美国 · 北美 | 1C / 1G / 10G / 1000G 流量 | 9929 双ISP住宅 | **$9.44/月** | Monthly |
+| 10 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国精品网络 - 进阶版 | 美国 · 北美 | 2C / 2G / 40G / 3.91T 流量 | 9929 原生IP | **$10.32/月** | Quarterly |
+| 11 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国9929精品网络双ISP住宅IP VPS - 基础版 | 美国 · 北美 | 1C / 1G / 20G / 1.95T 流量 | 9929 双ISP住宅 | **$12.22/月** | Monthly |
+| 12 | [VMISS](https://vps.roveyy.com/provider/vmiss) | US.LA.9929.Pro | 美国洛杉矶 · 北美 | 1C / 2G / 20G / 1.46T 流量 | AS9929 | **$14.49/月** | Monthly |
+| 13 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 德国9929精品网络双栈双原生IP VPS - 进阶版 | 德国 · 欧洲 | 2C / 2G / 40G / 5.86T 流量 | 9929 双原生 | **$21.94/月** | Monthly |
+| 14 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国9929精品网络双ISP住宅IP VPS - 进阶版 | 美国 · 北美 | 2C / 2G / 40G / 3.91T 流量 | 9929 双ISP住宅 | **$21.94/月** | Monthly |
+| 15 | [VMISS](https://vps.roveyy.com/provider/vmiss) | US.LA.9929.Elite | 美国洛杉矶 · 北美 | 2C / 4G / 40G / 2.44T 流量 | AS9929 | **$27.54/月** | Monthly |
+
+### 4.3 CMIN2 移动精品路线（移动国际高端回国通道）
+
+共 **5** 款在售 · 👉 [查看 CMIN2 专页](https://vps.roveyy.com/lines/cmin2)
+
+| # | 商家 | 套餐名称 | 机房 / 地区 | 配置 (CPU/内存/盘/流量) | 线路 | 折算月价 | 周期 |
+| :---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- |
+| 1 | [YUNYOO](https://vps.roveyy.com/provider/yunyoo) | 洛杉矶C.Std.B - Ultra | 美国洛杉矶 · 北美 | 8C / 8G / 200G | CMIN2+9929 宽带 | **$9.17/月** | Monthly |
+| 2 | [YUNYOO](https://vps.roveyy.com/provider/yunyoo) | 洛杉矶C.Std.T - Ultra | 美国洛杉矶 · 北美 | 8C / 16G / 200G / 1T 流量 | CMIN2+9929 | **$9.17/月** | Monthly |
+| 3 | [VMISS](https://vps.roveyy.com/provider/vmiss) | US.LA.CMIN2.Pro | 美国洛杉矶 · 北美 | 1C / 2G / 20G / 1.46T 流量 | CMIN2 | **$14.49/月** | Monthly |
+| 4 | [VMISS](https://vps.roveyy.com/provider/vmiss) | US.LA.CMIN2.Elite | 美国洛杉矶 · 北美 | 2C / 4G / 40G / 2.44T 流量 | CMIN2 | **$27.54/月** | Monthly |
+| 5 | [VMISS](https://vps.roveyy.com/provider/vmiss) | US.LA.CMIN2.Ultra | 美国洛杉矶 · 北美 | 4C / 8G / 80G / 3.91T 流量 | CMIN2 | **$54.35/月** | Monthly |
+
+### 4.4 AS4837 联通大带宽路线（大流量性价比）
+
+共 **8** 款在售 · 👉 [查看 AS4837 专页](https://vps.roveyy.com/lines/4837)
+
+| # | 商家 | 套餐名称 | 机房 / 地区 | 配置 (CPU/内存/盘/流量) | 线路 | 折算月价 | 周期 |
+| :---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- |
+| 1 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】美国4837特价年付版 | 美国 · 北美 | 1C / 1G / 10G / 600G 流量 | 4837 不限流量 | **$4.62/月** | Annually |
+| 2 | [SHANDUN](https://vps.roveyy.com/provider/shandun) | US 4837 GTT ISP | 美国 · 北美 | — | CN2/9929/4837 | **$4.99/月** | 1个月 |
+| 3 | [SHANDUN](https://vps.roveyy.com/provider/shandun) | US 9929 GTT ISP | 美国 · 北美 | — | CN2/9929/4837 | **$4.99/月** | 1个月 |
+| 4 | [SHANDUN](https://vps.roveyy.com/provider/shandun) | US 9929 NTT ISP | 美国 · 北美 | — | CN2/9929/4837 | **$4.99/月** | 1个月 |
+| 5 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国4837基础版 | 美国 · 北美 | 1C / 1G / 20G / 2.93T 流量 | 4837 不限流量 | **$9.44/月** | Monthly |
+| 6 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国4837进阶版 | 美国 · 北美 | 2C / 2G / 40G / 7.81T 流量 | 4837 不限流量 | **$13.89/月** | Monthly |
+| 7 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国4837不限流量Lite | 美国 · 北美 | 2C / 2G / 20G | 4837 不限流量 | **$96.94/月** | Monthly |
+| 8 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国4837豪华版 | 美国 · 北美 | 4C / 4G / 80G / 19.53T 流量 | 4837 不限流量 | **$97.08/月** | Monthly |
+
+### 4.5 双 ISP / 住宅原生 IP（跨境电商、流媒体与高纯净度需求）
+
+共 **120** 款在售 · 👉 [IP 纯净度免费检测](https://vps.roveyy.com/#/ip) · [丽萨主机专题](./guides/lisahost-vps-guide.md)
+
+| # | 商家 | 套餐名称 | 机房 / 地区 | 配置 (CPU/内存/盘/流量) | 线路 | 折算月价 | 周期 |
+| :---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- |
+| 1 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国9929精品网 - 美国原生ip | 美国 · 北美 | 1C / 1G / 10G / 400G 流量 | 年付特价 | **$3.46/月** | Annually |
+| 2 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】美国纽约双isp家宽住宅原生VPS - 特价年付版 | 美国纽约 · 北美 | 1C / 1G / 10G / 600G 流量 | 大带宽 不限流量 | **$4.62/月** | Annually |
+| 3 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】美国芝加哥双isp家宽住宅原生VPS - 特价年付版 | 美国芝加哥 · 北美 | 1C / 1G / 10G / 600G 流量 | 大带宽 不限流量 | **$4.62/月** | Annually |
+| 4 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国4837三网大陆回程优化 - 双ISP家宽住宅美国原生IP | 美国 · 北美 | 1C / 1G / 10G / 600G 流量 | 年付特价 | **$4.62/月** | Annually |
+| 5 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国纽约双isp家宽住宅原生VPS - 特价年付版 | 美国纽约 · 北美 | 1C / 1G / 10G / 600G 流量 | 年付特价 | **$4.62/月** | Annually |
+| 6 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国芝加哥双isp家宽住宅原生VPS - 特价年付版 | 美国芝加哥 · 北美 | 1C / 1G / 10G / 600G 流量 | 年付特价 | **$4.62/月** | Annually |
+| 7 | [YUNYOO](https://vps.roveyy.com/provider/yunyoo) | 洛杉矶4837ISP TCVM - Basic | 美国洛杉矶 · 北美 | 2C / 1G / 100G / 900G 流量 | 双 ISP 原生 | **$4.72/月** | Monthly |
+| 8 | [ZGOVPS](https://vps.roveyy.com/provider/zgovps) | Los Angeles ISP VPS - Specials - Starter | 多区 · 北美 | — | 特惠 | **$4.83/月** | Annually |
+| 9 | [SHANDUN](https://vps.roveyy.com/provider/shandun) | US 4837 GTT ISP | 美国 · 北美 | — | CN2/9929/4837 | **$4.99/月** | 1个月 |
+| 10 | [SHANDUN](https://vps.roveyy.com/provider/shandun) | US 9929 GTT ISP | 美国 · 北美 | — | CN2/9929/4837 | **$4.99/月** | 1个月 |
+| 11 | [SHANDUN](https://vps.roveyy.com/provider/shandun) | US 9929 NTT ISP | 美国 · 北美 | — | CN2/9929/4837 | **$4.99/月** | 1个月 |
+| 12 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】新加坡原生IP VPS - 特价年付版 | 新加坡 · 亚太 | 1C / 1G / 10G / 1.95T 流量 | 原生IP 大带宽 | **$5.39/月** | Annually |
+| 13 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】英国双ISP住宅IP VPS - 特价年付版 | 英国 · 欧洲 | 1C / 1G / 10G / 1.95T 流量 | 双ISP住宅 | **$5.39/月** | Annually |
+| 14 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 新加坡原生IP VPS - 特价年付版 | 新加坡 · 亚太 | 1C / 1G / 10G / 1.95T 流量 | 年付特价 | **$5.39/月** | Annually |
+| 15 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 英国双ISP住宅IP VPS - 特价年付版 | 英国 · 欧洲 | 1C / 1G / 10G / 1.95T 流量 | 年付特价 | **$5.39/月** | Annually |
+| 16 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】日本原生IP大带宽VPS - 特价年付版 | 日本 · 亚太 | 1C / 1G / 10G / 600G 流量 | 三网优化 原生IP | **$5.78/月** | Annually |
+| 17 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 【特价年付】美国9929精品网络双ISP住宅IP VPS - 特价年付版 | 美国 · 北美 | 1C / 1G / 10G / 600G 流量 | 9929 双ISP住宅 | **$5.78/月** | Annually |
+| 18 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 德国9929精品网络双栈双原生IP VPS - 特价年付版 | 多区 · 欧洲 | 1C / 1G / 10G / 600G 流量 | 年付特价 | **$5.78/月** | Annually |
+| 19 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 德国9929精品网络双栈双原生IP VPS - 特价年付版 | 德国 · 欧洲 | 1C / 1G / 10G / 600G 流量 | 9929 双原生 | **$5.78/月** | Annually |
+| 20 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 日本原生IP大带宽VPS - 大陆优化网络 | 日本 · 亚太 | 1C / 1G / 10G / 600G 流量 | 年付特价 | **$5.78/月** | Annually |
+
+### 4.6 欧美超低价入门款（月均 ≤ $3.50，练手 / 探针 / 轻量服务）
+
+👉 [美国机房实时库存](https://vps.roveyy.com/regions/us) · [欧洲机房实时库存](https://vps.roveyy.com/regions/eu) · [RackNerd 专题](./guides/racknerd-vps-guide.md)
+
+| # | 商家 | 套餐名称 | 机房 / 地区 | 配置 (CPU/内存/盘/流量) | 线路 | 折算月价 | 周期 |
+| :---: | :--- | :--- | :--- | :--- | :--- | ---: | :--- |
+| 1 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | Promo 2 GB KVM VPS LA | 美国洛杉矶 · 北美 | 1C / 2G / 30G / 2T 流量 | PROMO VPS LA | **$1.07/月** | Annually |
+| 2 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | Promo 2 GB KVM VPS NY | 美国纽约州布法罗 · 北美 | 1C / 2G / 30G / 2T 流量 | PROMO VPS NY | **$1.07/月** | Annually |
+| 3 | [RACKNERD](https://vps.roveyy.com/provider/racknerd) | 1 GB KVM VPS | Deploy in Multiple Locations | 1C / 1G / 20G / 3T 流量 | 普通线路 | **$1.83/月** | annually |
+| 4 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | Promo Performance VPS NY Core | 美国纽约州布法罗 · 北美 | 1C / 30G / 2T 流量 | PROMO Performance | **$2.07/月** | Annually |
+| 5 | [YUNYOO](https://vps.roveyy.com/provider/yunyoo) | 美国堪萨斯 TCVM - Mini | 美国堪萨斯 · 北美 | 1C / 1G / 100G / 4T 流量 | 国际大带宽 | **$2.22/月** | Monthly |
+| 6 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 年付特惠 - A | 中国香港/美国 · 亚太 | 4C / 4G / 60G | 年付特惠 | **$2.30/月** | Annually |
+| 7 | [CLOUDCONE](https://vps.roveyy.com/provider/cloudcone) | SSD VPS 1 | Datacenters in USA | 2C / 1G / 30G / 4T 流量 | — | **$2.33/月** | — |
+| 8 | [RACKNERD](https://vps.roveyy.com/provider/racknerd) | 2.5 GB KVM VPS | Deploy in Multiple Locations | 2C / 2.5G / 30G / 6T 流量 | 普通线路 | **$2.33/月** | annually |
+| 9 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | 4K Write 256 GB NY | 美国 · 北美 | 1C / 2G / 256G / 2T 流量 | 4K Write Sensation | **$2.42/月** | Annually |
+| 10 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国 4H4G 60M | 美国 · 北美 | 4C / 4G / 50G | 美国特惠 | **$2.64/月** | Monthly |
+| 11 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国精品网-A型 | 美国 · 北美 | 2C / 2G / 30G | CN2 GIA | **$2.78/月** | Monthly |
+| 12 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | Promo Performance VPS NY Plus | 美国纽约州布法罗 · 北美 | 1C / 40G / 4T 流量 | PROMO Performance | **$2.91/月** | Annually |
+| 13 | [DEDIROCK](https://vps.roveyy.com/provider/dedirock) | i9 VPS NY Core | 美国 · 北美 | 1C / 30G / 2T 流量 | The i9 Dream | **$2.92/月** | Annually |
+| 14 | [GREENCLOUDVPS](https://vps.roveyy.com/provider/greencloudvps) | EPYCCA-2 | 欧洲/美国多区 · 欧洲 | 2C / 3G / 35G / 5T 流量 | 普通线路 | **$2.92/月** | Annually |
+| 15 | [GREENCLOUDVPS](https://vps.roveyy.com/provider/greencloudvps) | EPYCUT-2 | 欧洲/美国多区 · 欧洲 | 2C / 3G / 35G / 5T 流量 | 普通线路 | **$2.92/月** | Annually |
+| 16 | [PANSTAR](https://vps.roveyy.com/provider/panstar) | UKLite Nano | 英国伦敦 · 欧洲 | 1C / 512M / 5G / 1T 流量 | UK Lite | **$2.99/月** | Monthly |
+| 17 | [RACKNERD](https://vps.roveyy.com/provider/racknerd) | 2 GB KVM VPS | Deploy in Multiple Locations | 2C / 2G / 35G / 5T 流量 | 普通线路 | **$3.00/月** | annually |
+| 18 | [YUNYOO](https://vps.roveyy.com/provider/yunyoo) | 英国纽卡斯尔 TCVM - Basic | 英国纽卡斯尔 · 欧洲 | 2C / 1G / 100G / 8T 流量 | 国际大带宽 | **$3.33/月** | Monthly |
+| 19 | [LISAHOST](https://vps.roveyy.com/provider/lisahost) | 美国9929精品网 - 美国原生ip | 美国 · 北美 | 1C / 1G / 10G / 400G 流量 | 年付特价 | **$3.46/月** | Annually |
+| 20 | [CHUNFENGYUN](https://vps.roveyy.com/provider/chunfengyun) | 美国精品网-B型 | 美国 · 北美 | 2C / 4G / 50G | CN2 GIA | **$3.47/月** | Monthly |
+
+---
+
+## 五、自建与本地更新说明
+
+- 本页面由 [`scripts/generate_live_stock.py`](./scripts/generate_live_stock.py) 零依赖脚本自动生成（仅使用 Python 标准库）。
+- 实时全量库存筛选、历史补货趋势与免费 IP 纯净度检测请访问 **[VPS 雷达 (https://vps.roveyy.com)](https://vps.roveyy.com/)**。
+- 想只盯特定商家或预算？可使用仓库自带的 [`scripts/rss_restock_notifier.py`](./scripts/rss_restock_notifier.py) 定时监听 `https://vps.roveyy.com/rss.xml`。
