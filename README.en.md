@@ -1,4 +1,4 @@
-# VPS Radar: Live Cloud & Budget KVM VPS Stock Tracker, CN-Route Guide & Restock Alerts (2026)
+# VPS Radar: Live Cloud & Budget KVM VPS Stock Tracker, CN-Route Guide & Restock Alerts (2027)
 
 [简体中文](./README.md) | **English** | [Live Stock Leaderboard (`LIVE-STOCK.md`)](./LIVE-STOCK.md) | [3-Min Embed, Webhook & Badges Guide](./guides/embed-and-webhook-guide.md#english-integration-guide)
 
@@ -15,13 +15,14 @@ An open-source, real-time VPS inventory radar and route selection guide for deve
 <!-- LIVE_STATS_END -->
 
 > 🔗 **Live Dashboards, Feeds & Free Developer Tools (`vps.roveyy.com`)**
-> - **Web Stock & Price Radar**: [https://vps.roveyy.com](https://vps.roveyy.com) — Monitoring **19 VPS providers** and 1,100+ plans with normalized monthly pricing (converting annual/quarterly/semi-annual cycles to true monthly USD cost).
+> - **Web Stock & Price Radar**: [https://vps.roveyy.com/en](https://vps.roveyy.com/en) — Monitoring **19 VPS providers** and 1,100+ plans with normalized monthly pricing (converting annual/quarterly/semi-annual cycles to true monthly USD cost).
+> - **Free Network & VPS Toolkit (No Login)**: [IP Lab V3 (Purity, 10 Blocklists & BGP)](https://vps.roveyy.com/en/tools/ip-check) · [Global Online Ping & MTR Tracer](https://vps.roveyy.com/en/tools/ping) · [VPS Value Calculator (10 Currencies)](https://vps.roveyy.com/en/tools/calculator) · [Benchmark Scripts & Looking Glass Hub](https://vps.roveyy.com/en/tools/scripts)
+> - **Guides, Rankings & Tutorials**: [Restock Monitors Compared (2027)](https://vps.roveyy.com/en/guides/vps-restock-monitors) · [Comparison Hub](https://vps.roveyy.com/en/vs) · [VPS Glossary](https://vps.roveyy.com/en/glossary) · [Technical Blog (12 EN + 12 ZH Guides)](https://vps.roveyy.com/en/blog)
 > - **Daily Auto-Updated Stock Leaderboard**: [`LIVE-STOCK.md`](./LIVE-STOCK.md) — Regenerated daily at `00:00 UTC` via GitHub Actions from live API data.
-> - **IP Purity & ASN Checker**: [`https://vps.roveyy.com/#/ip`](https://vps.roveyy.com/#/ip) — Free instant check for datacenter vs. residential/ISP classification on any IPv4/IPv6.
 > - **RSS 2.0 Restock Feed**: [`https://vps.roveyy.com/rss.xml`](https://vps.roveyy.com/rss.xml) — Latest 50 restock events, ready for [`scripts/rss_restock_notifier.py`](./scripts/rss_restock_notifier.py).
 > - **3-Min Embed, Webhook & Dynamic Badges Kit**: [**Self-Serve Integration Guide**](./guides/embed-and-webhook-guide.md#english-integration-guide) — Zero-cost RSS/Discord/Telegram/Feishu/DingTalk/WeCom alerts & live Shields.io badges.
 > - **Telegram Budget Alert Channel**: [@vps_leida](https://t.me/vps_leida) — Curated high-value restocks (anti-spam filtered), plus custom 1-on-1 alerts via [@vps_roveyy_bot](https://t.me/vps_roveyy_bot).
-> - **LLM / AI Index**: [`https://vps.roveyy.com/llms.txt`](https://vps.roveyy.com/llms.txt) · [`https://vps.roveyy.com/llms-full.txt`](https://vps.roveyy.com/llms-full.txt)
+> - **LLM / AI Index**: [`llms.txt`](https://vps.roveyy.com/llms.txt) · [`llms-full.txt`](https://vps.roveyy.com/llms-full.txt) · [`llms-en.txt`](https://vps.roveyy.com/llms-en.txt)
 
 ---
 

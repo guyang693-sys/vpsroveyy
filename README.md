@@ -1,4 +1,4 @@
-# 海外高性价比 VPS 选机与回国优化线路指南（2026）
+# 海外高性价比 VPS 选机与回国优化线路指南（2027）
 
 **简体中文** | [English (`README.en.md`)](./README.en.md) | [每日实时有货榜单 (`LIVE-STOCK.md`)](./LIVE-STOCK.md) | [3 分钟免费接入推送 & 徽章](./guides/embed-and-webhook-guide.md)
 
@@ -16,14 +16,15 @@
 
 > 🔔 **实时库存、专题指南与秒级补货工具**  
 > - **在线雷达看板**：[https://vps.roveyy.com](https://vps.roveyy.com)（实时监控 19 家商家上千款套餐，支持按地区 / 线路 / 预算筛选、折算月价与横向对比）  
+> - **四大免费独立工具（免登录）**：[IP 实验室 V3（纯净度 / 10 大黑名单 / BGP）](https://vps.roveyy.com/tools/ip-check) · [全球在线 Ping & MTR 路由追踪](https://vps.roveyy.com/tools/ping) · [VPS 剩余价值计算器（10 币种导图）](https://vps.roveyy.com/tools/calculator) · [一键验机脚本与 Looking Glass 汇总](https://vps.roveyy.com/tools/scripts)  
+> - **全站精选专题与教程**：[监控工具横向对比指南](https://vps.roveyy.com/guides/vps-restock-monitors) · [2027 元旦跨年特惠专场](https://vps.roveyy.com/new-year-2027) · [双语博客教程中心（24 篇）](https://vps.roveyy.com/blog) · [VPS 黑话避坑词典](https://vps.roveyy.com/glossary) · [商家对比总汇](https://vps.roveyy.com/vs)  
 > - **热门单商家实测与补货专题**：[DMIT 补货指南](./guides/dmit-restock-guide.md) · [搬瓦工限量版指南](./guides/bandwagonhost-restock-guide.md) · [RackNerd 低价年付指南](./guides/racknerd-vps-guide.md) · [ZgoVPS 选机指南](./guides/zgovps-vps-guide.md) · [丽萨主机双 ISP 指南](./guides/lisahost-vps-guide.md)  
 > - **每日自动更新榜单**：[`LIVE-STOCK.md`](./LIVE-STOCK.md)（每天 UTC 00:00 由 GitHub Actions 自动同步实时有货排行与线路分类）  
 > - **Telegram 性价比补货频道**：[@vps_leida](https://t.me/vps_leida)（仅播报月付 `$30` 以内高性价比补货，防刷屏）  
 > - **Telegram 自定义私信提醒 Bot**：[@vps_roveyy_bot](https://t.me/vps_roveyy_bot)（按商家 / 线路 / 预算订阅，有货一对一私信）  
 > - **RSS 补货订阅源**：[`https://vps.roveyy.com/rss.xml`](https://vps.roveyy.com/rss.xml)（配合本仓库 [`scripts/rss_restock_notifier.py`](./scripts/rss_restock_notifier.py) 可自建定向提醒）  
 > - **站长 / 群主 3 分钟免费接入推送 & 博客徽章**：[**自助接入指南（RSS / Webhook / Shields.io 动态徽章）**](./guides/embed-and-webhook-guide.md)（支持 TG / Discord / 飞书 / 企业微信 / 钉钉 / GitHub Actions 零服务器托管）  
-> - **IP 纯净度快速检测**：[`https://vps.roveyy.com/#/ip`](https://vps.roveyy.com/#/ip)  
-> - **AI / 大模型站点摘要**：[`https://vps.roveyy.com/llms.txt`](https://vps.roveyy.com/llms.txt)
+> - **AI / 大模型站点摘要**：[`llms.txt`](https://vps.roveyy.com/llms.txt) · [`llms-full.txt`](https://vps.roveyy.com/llms-full.txt) · [`llms-en.txt`](https://vps.roveyy.com/llms-en.txt)
 
 ---
 
