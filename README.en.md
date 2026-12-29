@@ -10,7 +10,7 @@
 An open-source, real-time VPS inventory radar and route selection guide for developers, DevOps engineers, and homelab builders. Track live availability across **19 VPS providers** (including **RackNerd, CloudCone, ColoCrossing, DediRock, GreenCloudVPS, BandwagonHost, DMIT, ZgoVPS, V.PS, VMISS, LisaHost**), compare normalized monthly pricing, check IP datacenter/residential purity, and automate restock alerts with zero third-party dependencies.
 
 <!-- LIVE_STATS_START -->
-> 📊 **Live Inventory Snapshot** (synced `2026-12-28 00:39 UTC`): Tracking **19** providers and **1,146** VPS plans, with **490** currently in stock (starting from **$1.07/mo**; CN2 GIA: **20** / AS9929: **14** / CMIN2: **2** / Dual-ISP Residential: **111**)
+> 📊 **Live Inventory Snapshot** (synced `2026-12-29 01:04 UTC`): Tracking **19** providers and **1,146** VPS plans, with **472** currently in stock (starting from **$1.07/mo**; CN2 GIA: **20** / AS9929: **14** / CMIN2: **2** / Dual-ISP Residential: **108**)
 > 👉 Browse today's full ranked in-stock tables: [**LIVE-STOCK.md (Auto-updated daily at 00:00 UTC)**](./LIVE-STOCK.md)
 <!-- LIVE_STATS_END -->
 
