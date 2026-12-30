@@ -7,15 +7,15 @@
 [![Telegram @vps_leida](https://img.shields.io/badge/Telegram-@vps__leida-26A5E4?logo=telegram&logoColor=white)](https://t.me/vps_leida)
 [![RSS Restock Feed](https://img.shields.io/badge/RSS-Restock%20Feed-f97316?logo=rss&logoColor=white)](https://vps.roveyy.com/rss.xml)
 
-An open-source, real-time VPS inventory radar and route selection guide for developers, DevOps engineers, and homelab builders. Track live availability across **19 VPS providers** (including **RackNerd, CloudCone, ColoCrossing, DediRock, GreenCloudVPS, BandwagonHost, DMIT, ZgoVPS, V.PS, VMISS, LisaHost**), compare normalized monthly pricing, check IP datacenter/residential purity, and automate restock alerts with zero third-party dependencies.
+An open-source, real-time VPS inventory radar and route selection guide for developers, DevOps engineers, and homelab builders. Track live availability across **26 VPS providers** (including **RackNerd, CloudCone, ColoCrossing, DediRock, GreenCloudVPS, BandwagonHost, DMIT, ZgoVPS, V.PS, VMISS, LisaHost**), compare normalized monthly pricing, check IP datacenter/residential purity, and automate restock alerts with zero third-party dependencies.
 
 <!-- LIVE_STATS_START -->
-> 📊 **Live Inventory Snapshot** (synced `2026-12-29 01:04 UTC`): Tracking **19** providers and **1,146** VPS plans, with **472** currently in stock (starting from **$1.07/mo**; CN2 GIA: **20** / AS9929: **14** / CMIN2: **2** / Dual-ISP Residential: **108**)
+> 📊 **Live Inventory Snapshot** (synced `2026-12-30 00:37 UTC`): Tracking **26** providers and **1,547** VPS plans, with **643** currently in stock (starting from **$1.07/mo**; CN2 GIA: **28** / AS9929: **32** / CMIN2: **8** / Dual-ISP Residential: **177**)
 > 👉 Browse today's full ranked in-stock tables: [**LIVE-STOCK.md (Auto-updated daily at 00:00 UTC)**](./LIVE-STOCK.md)
 <!-- LIVE_STATS_END -->
 
 > 🔗 **Live Dashboards, Feeds & Free Developer Tools (`vps.roveyy.com`)**
-> - **Web Stock & Price Radar**: [https://vps.roveyy.com/en](https://vps.roveyy.com/en) — Monitoring **19 VPS providers** and 1,100+ plans with normalized monthly pricing (converting annual/quarterly/semi-annual cycles to true monthly USD cost).
+> - **Web Stock & Price Radar**: [https://vps.roveyy.com/en](https://vps.roveyy.com/en) — Monitoring **26 VPS providers** and 1,100+ plans with normalized monthly pricing (converting annual/quarterly/semi-annual cycles to true monthly USD cost).
 > - **Free Network & VPS Toolkit (No Login)**: [IP Lab V3 (Purity, 10 Blocklists & BGP)](https://vps.roveyy.com/en/tools/ip-check) · [Global Online Ping & MTR Tracer](https://vps.roveyy.com/en/tools/ping) · [VPS Value Calculator (10 Currencies)](https://vps.roveyy.com/en/tools/calculator) · [Benchmark Scripts & Looking Glass Hub](https://vps.roveyy.com/en/tools/scripts)
 > - **Guides, Rankings & Tutorials**: [Restock Monitors Compared (2027)](https://vps.roveyy.com/en/guides/vps-restock-monitors) · [Comparison Hub](https://vps.roveyy.com/en/vs) · [VPS Glossary](https://vps.roveyy.com/en/glossary) · [Technical Blog (12 EN + 12 ZH Guides)](https://vps.roveyy.com/en/blog)
 > - **Daily Auto-Updated Stock Leaderboard**: [`LIVE-STOCK.md`](./LIVE-STOCK.md) — Regenerated daily at `00:00 UTC` via GitHub Actions from live API data.
@@ -55,7 +55,7 @@ If your applications or users connect between North America / Europe / APAC and 
 
 ## 3. Monitored VPS Providers Directory
 
-All 19 providers below are continuously polled from public pricing and checkout pages by [VPS Radar](https://vps.roveyy.com). Click any provider to view real-time stock, verified promo codes, Looking Glass speed-test links, and 30-day restock frequency:
+All 26 providers below are continuously polled from public pricing and checkout pages by [VPS Radar](https://vps.roveyy.com). Click any provider to view real-time stock, verified promo codes, Looking Glass speed-test links, and 30-day restock frequency:
 
 | Provider | Primary Focus & Regions | Live Radar & Restock History | Deep-Dive Guide |
 | :--- | :--- | :--- | :--- |

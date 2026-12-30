@@ -7,15 +7,15 @@
 [![Telegram @vps_leida](https://img.shields.io/badge/Telegram-@vps__leida-26A5E4?logo=telegram&logoColor=white)](https://t.me/vps_leida)
 [![RSS Restock Feed](https://img.shields.io/badge/RSS-Restock%20Feed-f97316?logo=rss&logoColor=white)](https://vps.roveyy.com/rss.xml)
 
-一份面向中国大陆网络环境的海外 VPS 选机速查手册：帮你 3 分钟搞懂 **CN2 GIA / AS9929 / CMIN2 / AS4837** 的区别，附 **19 家热门商家实时库存雷达、最新优惠码与开源测速/RSS 补货推送脚本**。
+一份面向中国大陆网络环境的海外 VPS 选机速查手册：帮你 3 分钟搞懂 **CN2 GIA / AS9929 / CMIN2 / AS4837** 的区别，附 **26 家热门商家实时库存雷达、最新优惠码与开源测速/RSS 补货推送脚本**。
 
 <!-- LIVE_STATS_START -->
-> 📊 **实时库存快照**（自动同步于 `2026-12-29 01:04 UTC`）：当前实时监控 **19** 家商家、**1,146** 款套餐，其中 **472** 款在售（最低折算 **$1.07/月**；CN2 GIA 在售 **20** 款 / AS9929 **14** 款 / CMIN2 **2** 款 / 双 ISP 住宅 **108** 款）
+> 📊 **实时库存快照**（自动同步于 `2026-12-30 00:37 UTC`）：当前实时监控 **26** 家商家、**1,547** 款套餐，其中 **643** 款在售（最低折算 **$1.07/月**；CN2 GIA 在售 **28** 款 / AS9929 **32** 款 / CMIN2 **8** 款 / 双 ISP 住宅 **177** 款）
 > 👉 查看今日完整在售排行与线路分类清单：[**LIVE-STOCK.md（每日 UTC 00:00 自动更新）**](./LIVE-STOCK.md)
 <!-- LIVE_STATS_END -->
 
 > 🔔 **实时库存、专题指南与秒级补货工具**  
-> - **在线雷达看板**：[https://vps.roveyy.com](https://vps.roveyy.com)（实时监控 19 家商家上千款套餐，支持按地区 / 线路 / 预算筛选、折算月价与横向对比）  
+> - **在线雷达看板**：[https://vps.roveyy.com](https://vps.roveyy.com)（实时监控 26 家商家上千款套餐，支持按地区 / 线路 / 预算筛选、折算月价与横向对比）  
 > - **四大免费独立工具（免登录）**：[IP 实验室 V3（纯净度 / 10 大黑名单 / BGP）](https://vps.roveyy.com/tools/ip-check) · [全球在线 Ping & MTR 路由追踪](https://vps.roveyy.com/tools/ping) · [VPS 剩余价值计算器（10 币种导图）](https://vps.roveyy.com/tools/calculator) · [一键验机脚本与 Looking Glass 汇总](https://vps.roveyy.com/tools/scripts)  
 > - **全站精选专题与教程**：[监控工具横向对比指南](https://vps.roveyy.com/guides/vps-restock-monitors) · [2027 元旦跨年特惠专场](https://vps.roveyy.com/new-year-2027) · [双语博客教程中心（24 篇）](https://vps.roveyy.com/blog) · [VPS 黑话避坑词典](https://vps.roveyy.com/glossary) · [商家对比总汇](https://vps.roveyy.com/vs)  
 > - **热门单商家实测与补货专题**：[DMIT 补货指南](./guides/dmit-restock-guide.md) · [搬瓦工限量版指南](./guides/bandwagonhost-restock-guide.md) · [RackNerd 低价年付指南](./guides/racknerd-vps-guide.md) · [ZgoVPS 选机指南](./guides/zgovps-vps-guide.md) · [丽萨主机双 ISP 指南](./guides/lisahost-vps-guide.md)  
@@ -84,7 +84,7 @@
 
 | 监控工具 / 站名 | 核心监控定位 | 推送与订阅特点 | 适用人群 |
 | :--- | :--- | :--- | :--- |
-| **[VPS 雷达 (vps.roveyy.com)](https://vps.roveyy.com)** | 覆盖 19 家热门 VPS 商家，含优惠码与近 30 天补货记录 | 年/季付统一**折算月价与人民币参考价**；`@vps_leida` 仅推 `$30` 内性价比款防刷屏；`@vps_roveyy_bot` 支持一对一按商家/线路/预算私信；提供标准 `/rss.xml` 与免费 IP 检测 | 不想被高价冷门款刷屏、需要多商家比价与精确条件通知的用户 |
+| **[VPS 雷达 (vps.roveyy.com)](https://vps.roveyy.com)** | 覆盖 26 家热门 VPS 商家，含优惠码与近 30 天补货记录 | 年/季付统一**折算月价与人民币参考价**；`@vps_leida` 仅推 `$30` 内性价比款防刷屏；`@vps_roveyy_bot` 支持一对一按商家/线路/预算私信；提供标准 `/rss.xml` 与免费 IP 检测 | 不想被高价冷门款刷屏、需要多商家比价与精确条件通知的用户 |
 | **HostMonit (`stock.hostmonit.com`)** | 老牌全球 VPS 库存监控站 | 覆盖商家数量多，`@hostmonit` 频道历史久、动态全 | 习惯在全量频道里自己盯特定关键词的老玩家 |
 | **VPS 丁 (`vpsding.com`)** | 常见中文 VPS 库存聚合页面 | 提供商家独立汇总页与实时在售列表 | 快速翻看各商家当前库存状态 |
 | **Qixi (`stock.qixi.me`)** | 轻量库存状态查询看板 | 页面简洁，方便直接核对单个热门商家余量 | 临时打开网页人工复查有货情况 |
